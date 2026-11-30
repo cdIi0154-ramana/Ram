@@ -74,5 +74,15 @@ public class BookController {
     ResponseEntity<List <Book>> findbyprice(@RequestParam Double price) {
         return new ResponseEntity<>(bookService.findbooksbyprice(price), HttpStatus.OK);
     }
+    @GetMapping("/hello")
+    ResponseEntity<?> hello() {
+        String str = "Hi ";
+        Integer a = 10;
+        Integer b = 40;
+        Integer c = a + b;
+        str += c.toString();
+        return new ResponseEntity<>(str, HttpStatus.OK);
+
+    }
 
 }
