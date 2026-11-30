@@ -77,6 +77,7 @@ public class BookController {
     @GetMapping("/hello")
     ResponseEntity<?> hello() {
         String str = "Hello world ";
+        String str = "Hello ";
         Integer a = 10;
         Integer b = 40;
         Integer c = a + b;
